@@ -1,0 +1,43 @@
+# Build artifacts
+Debug/
+Release/
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+*.su
+
+# IDE / Editor
+.metadata/
+.cproject-bak
+.settings/
+*.swp
+*.swo
+*~
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Credentials / local config (certificates, passwords, etc.)
+ca.crt
+*.pem
+*.key
+.env.local
+mqtt_bridge.env
+
+# Temporary / user-specific
+*.tmp
+*.bak
