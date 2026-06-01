@@ -76,7 +76,7 @@
 #define APP_MQTT_PERIOD_MS        1000          /* publish at most once per second */
 #define APP_LOCATION_TYPE         "gate"
 #define APP_LOCATION_ID           "Gate-1"
-#define APP_CAMERA_ID             "CAM_REAL_GATE_1"
+#define APP_CAMERA_ID             "node_1777203974439"
 #define APP_SECONDS_PER_PERSON    3             /* wait_time_sec = queue_length * this */
 
 /* Display */
