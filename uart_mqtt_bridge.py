@@ -197,7 +197,7 @@ def main():
 
             # Injetar grid_data sintético com coordenadas do Jorge (lon/lat geográficas)
             if not data.get("grid_data"):
-                data["grid_data"] = [{"x": -8.65, "y": 40.63, "count": total_people}]
+                data["grid_data"] = [{"x": 135.09, "y": 62.54, "count": total_people}]
 
             if event_type == "queue_update":
                 # 1. Enriquecer queue_update com location_type e location_id
@@ -213,7 +213,7 @@ def main():
                     "event_type": "crowd_density",
                     "timestamp": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                     "level": 0,
-                    "grid_data": [{"x": -8.65, "y": 40.63, "count": total_people}],
+                    "grid_data": [{"x": 135.09, "y": 62.54, "count": total_people}],
                     "total_people": int(total_people),
                     "metadata": {
                         "camera_id": args.congestion_camera_id,
